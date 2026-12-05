@@ -167,12 +167,12 @@ a, button, input, select, summary {
 .hero--home {
   background-image:
     linear-gradient(rgba(27,47,82,0.88), rgba(27,47,82,0.90)),
-    url("https://images.unsplash.com/photo-1758691737568-a1572060ce5a?auto=format&fit=crop&w=1800&q=70");
+    url("assets/photos/hero-team.jpg");
 }
 .hero--benefits {
   background-image:
     linear-gradient(rgba(27,47,82,0.88), rgba(27,47,82,0.90)),
-    url("https://images.unsplash.com/photo-1758518730083-4c12527b6742?auto=format&fit=crop&w=1800&q=70");
+    url("assets/photos/team-meeting.jpg");
 }
 .hero-inner {
   padding: 88px 24px;
@@ -804,7 +804,7 @@ form:has(#f-role option[value="employer"]:checked) .ee-only { display: none !imp
 .hero--data {
   background-image:
     linear-gradient(rgba(27,47,82,0.88), rgba(27,47,82,0.90)),
-    url("https://images.unsplash.com/photo-1584169417032-d34e8d805e8b?auto=format&fit=crop&w=1800&q=70");
+    url("assets/photos/data-hero.jpg");
 }
 .hero-inner--data {
   padding: 96px 24px;
@@ -1053,7 +1053,7 @@ form:has(#f-role option[value="employer"]:checked) .ee-only { display: none !imp
 .hero--about {
   background-image:
     linear-gradient(rgba(27,47,82,0.88), rgba(27,47,82,0.90)),
-    url("https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1800&q=70");
+    url("assets/photos/handshake.jpg");
 }
 .hero-inner--tight { gap: 22px; }
 .hero-h1--wide { max-width: 860px; }
@@ -1209,7 +1209,7 @@ img[width="150"] { transition: transform .4s ease; }
 .hero--contact {
   background-image:
     linear-gradient(rgba(27,47,82,0.88), rgba(27,47,82,0.90)),
-    url("https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1800&q=70");
+    url("assets/photos/workshop.jpg");
 }
 
 /* Home's left column is gap 20px; Benefits, About and Contact specify 24px */
@@ -1688,8 +1688,6 @@ img[width="150"] { max-width: none; }
   .mBtn--green:hover, .btn--green:hover { background: #B4E58A !important; color: #12233F !important; }
   .mBtn--blue:hover, .btn--blue:hover { background: #0E5F8A !important; color: #FFFFFF !important; }
   .mBtn--navy:hover, .btn--navy:hover { background: #2C4A7C !important; color: #FFFFFF !important; }
-  .tile:hover { transform: translateY(-4px); }
-  .mCard:hover { transform: translateY(-4px); border-color: #9AD66A; }
   .logo-link:hover { opacity: .82; }
   .nav-link:hover { color: #1579AC; text-decoration: none; }
   .nav-link.is-current:hover { text-decoration: underline; text-underline-offset: 4px; }
@@ -1702,16 +1700,243 @@ img[width="150"] { max-width: none; }
   .site-footer a:hover { color: #FFFFFF; text-decoration: underline; text-underline-offset: 3px; }
   a[href^="tel:"]:hover,
   a[href^="mailto:"]:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .card:hover {
-    transform: translateY(-4px);
-    border-color: #9AD66A !important;
-    color: #FFFFFF;
-  }
-  .faq details:hover {
-    border-color: #1579AC !important;
-    box-shadow: 0 6px 16px rgba(27,47,82,.08);
-  }
-  .faq summary:hover { color: #1579AC; }
   .btn--outline:hover { background: #FFFFFF !important; color: #1B2F52 !important; }
   section div:hover > img[width="150"] { transform: scale(1.04); }
+}
+
+
+/* ===========================================================
+   Corporate look, matched to the members' landing pages
+   =========================================================== */
+
+/* calm page: no entrance animations or headshot zoom */
+#top > div > *, #top .tile > *, #top .card > *, #top.hero--data .tile > *, #top.hero--data .tile li { animation: none; }
+section div:hover > img[width="150"] { transform: none; }
+
+/* photos */
+.photo-band { box-sizing: border-box; max-width: 1120px; margin: 0 auto; padding: 72px 24px 0; }
+.photo-band img { display: block; width: 100%; height: clamp(160px, 22vw, 260px); object-fit: cover; border-radius: 22px; box-shadow: 0 22px 48px rgba(27,47,82,.18); }
+.photo-band + * { padding-top: 48px !important; }
+section[data-bg="navy"] { background: linear-gradient(180deg, rgba(18,35,63,.90), rgba(27,47,82,.82)), #1B2F52 var(--photo) center / cover no-repeat; }
+
+/* cards */
+#employers .grid .tile, #employees .grid .tile, #what .tile, #role .tile, #curious .tile, #fit .tile, #license .tile, #steps .tile, #team .tile {
+  border-top: 4px solid #1579AC;
+  box-shadow: 0 10px 26px rgba(27,47,82,.07);
+}
+
+/* icons: one style everywhere (rounded square, thin blue line) */
+.icon-tile, .circ, .circ-green, .circ-pale {
+  width: 40px; height: 40px; flex: none; border-radius: 12px; background: #E3EFF6;
+  display: flex; align-items: center; justify-content: center;
+}
+.icon-tile { width: 48px; height: 48px; }
+.check, .check-lg { box-sizing: border-box; width: 40px; height: 40px; padding: 9px; margin-top: 0; flex: none; border-radius: 12px; background: #E3EFF6; }
+.icon-tile svg, .circ svg, .circ-green svg, .circ-pale svg { width: 22px; height: 22px; }
+.icon-tile svg, .circ svg, .circ-green svg, .circ-pale svg, .check, .check-lg { stroke: #1579AC; stroke-width: 1.8; }
+
+/* numbered steps */
+.step-num, .step-circ, .num-badge { width: 40px; height: 40px; border-radius: 999px; background: #9AD66A; color: #12233F; font-size: 17px; font-weight: 800; }
+
+/* FAQ arrows instead of plus signs */
+.faq .plus { box-sizing: border-box; flex: none; width: 9px; height: 9px; min-width: 0; padding: 0; overflow: hidden; font-size: 0; line-height: 0; background: none; border: 0; border-right: 2px solid #1579AC; border-bottom: 2px solid #1579AC; border-radius: 0; transform: rotate(45deg); }
+.faq details[open] .plus { transform: rotate(225deg); }
+
+@media (hover: hover) and (pointer: fine) {
+}
+
+/* the premium figure card drifts gently, as on the landing page */
+@media (prefers-reduced-motion: no-preference) {
+  #cost .tile:has(.stat-num), #employers .tile:has(.stat-num) { animation: stat-float 5s ease-in-out infinite; will-change: transform; backface-visibility: hidden; }
+}
+@keyframes stat-float {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(.001deg); }
+  50%      { transform: translate3d(0, -14px, 0) rotate(.001deg); }
+}
+@media (max-width: 767px) {
+  .photo-band { padding-top: 40px; }
+  .photo-band + * { padding-top: 28px !important; }
+}
+
+/* team contact details */
+.member-contact { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 10px; padding-top: 10px; border-top: 1px solid #E1E8F0; }
+.member-contact a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; max-width: 100%; font-size: 15px; font-weight: 600; color: #0E5F8A; overflow-wrap: anywhere; }
+.member-contact svg { flex: none; }
+
+/* team contacts on the legal pages */
+.legal-contacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.legal-contact { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0; padding: 18px 20px; border: 1px solid #E1E8F0; border-top: 4px solid #1579AC; border-radius: 14px; background: #F8F9FC; }
+.legal-contact a { display: inline-flex; align-items: center; min-height: 36px; max-width: 100%; padding: 0; font-size: 15px; overflow-wrap: anywhere; }
+@media (max-width: 599px) { .legal-contacts { grid-template-columns: minmax(0, 1fr); } .legal-contact a { min-height: 44px; } }
+
+/* organised footer: logo, explore, contact, office, then a quiet legal row */
+.site-footer .footer-top { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .8fr) minmax(0, 1.35fr) minmax(0, 1.15fr); gap: 40px 32px; align-items: start; }
+.site-footer .fcol { gap: 10px; }
+.site-footer .fcol p { line-height: 1.6; }
+.site-footer .fhead { margin-bottom: 6px; color: #FFFFFF; }
+.fnote { font-size: 13px; color: #9FB2CF; }
+.fhours { padding-top: 6px; }
+.footer-disclaimer { margin: 0; padding-top: 24px; border-top: 1px solid rgba(143,172,214,.22); font-size: 13px; line-height: 1.6; color: #9FB2CF; }
+.site-footer .footer-bottom { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; margin: 0; }
+.footer-legal { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.footer-legal a { display: inline-flex; align-items: center; min-height: 40px; }
+@media (max-width: 900px) { .site-footer .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 599px) {
+  .site-footer .footer-top { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .site-footer .fcol { gap: 0; }
+  .site-footer .fcol--brand { gap: 14px; }
+  .site-footer .fcol--company p, .site-footer .fcol--contact p { display: flex; align-items: center; min-height: 40px; }
+}
+
+.site-footer .fcol--hours p { display: block; }
+@media (max-width: 599px) { .site-footer .fcol--hours { gap: 10px; } }
+
+/* FAQ boxes: same look and hover as the members' landing pages */
+.faq details { border-color: #C9D6E4; border-radius: 16px; box-shadow: 0 10px 26px rgba(27,47,82,.07); transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.faq summary { transition: color .2s ease; }
+@media (hover: hover) and (pointer: fine) {
+  .faq details:hover { transform: translateY(-3px); border-color: #1579AC; box-shadow: 0 16px 32px rgba(27,47,82,.14); }
+  .faq summary:hover { color: #0E5F8A; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq details:hover { transform: none; }
+}
+
+/* The blind spot: two even columns, two matching lists */
+#why .blind-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+#why .h2 { text-wrap: balance; }
+#why .blind-right { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+#why .count-tile { gap: 0; padding: 24px 24px 12px; border: 1px solid #E1E8F0; border-top: 4px solid #8A9BB3; border-radius: 16px; background: #F8F9FC; box-shadow: 0 10px 26px rgba(27,47,82,.07); }
+#why .count-tile--green { border-color: #CFE6BC; border-top-color: #6FB544; background: #F1F8EB; }
+#why .count-label { padding-bottom: 8px; }
+#why .count-tile span:not(.count-label) { position: relative; padding: 14px 0 14px 20px; border-top: 1px solid rgba(27,47,82,.10); font-size: 16px; line-height: 1.4; }
+#why .count-tile span:not(.count-label)::before { content: ""; position: absolute; left: 0; top: 21px; width: 8px; height: 8px; border-radius: 999px; background: #8A9BB3; }
+#why .count-tile--green span:not(.count-label)::before { background: #6FB544; }
+@media (max-width: 900px) { #why .blind-inner { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+@media (max-width: 599px) { #why .blind-right { grid-template-columns: minmax(0, 1fr); } }
+
+/* Logo: shield beside the name, so the name is readable */
+.site-header .logo-link, .site-footer .footer-logo-box { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
+.site-header .logo { height: 52px; width: auto; }
+.logo-text { display: flex; flex-direction: column; line-height: 1.15; text-transform: uppercase; white-space: nowrap; }
+.logo-name { font-size: 21px; font-weight: 800; letter-spacing: .04em; color: #1B2F52; }
+.logo-sub { font-size: 11.5px; font-weight: 700; letter-spacing: .13em; color: #2F6B3F; }
+.site-footer .footer-logo-box { align-self: flex-start; gap: 10px; padding: 10px 14px; }
+.site-footer .footer-logo { height: 40px; width: auto; }
+.site-footer .logo-name { font-size: 16px; }
+.site-footer .logo-sub { font-size: 9px; }
+@media (max-width: 767px) { .site-header .logo { height: 40px; } .site-header .logo-link { gap: 9px; } .logo-name { font-size: 17px; } .logo-sub { font-size: 9.5px; } }
+/* long email addresses stay readable on narrow phones */
+@media (max-width: 420px) { .member-contact a, .legal-contact a { font-size: 13.5px; } }
+
+/* small section labels look the same everywhere */
+main section:not(.hero) p.eyebrow.eyebrow--blue { margin: 0; font-size: 13px; line-height: 1.4; font-weight: 700; letter-spacing: .14em; color: #1579AC; }
+
+/* heading beside a photo */
+.split-head { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.side-photo { display: block; width: 100%; height: 280px; object-fit: cover; border-radius: 20px; box-shadow: 0 18px 40px rgba(27,47,82,.16); }
+#curious .three .ctile { flex-basis: 320px; }
+@media (max-width: 900px) { .split-head { grid-template-columns: minmax(0, 1fr); gap: 24px; } .side-photo { height: 220px; } }
+
+/* home: meet the team */
+.people-inner { display: flex; flex-direction: column; align-items: flex-start; gap: 32px; }
+.people { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.people li { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 24px 16px; text-align: center; background: #F8F9FC; border: 1px solid #E1E8F0; border-top: 4px solid #1579AC; border-radius: 16px; }
+.people img { width: 112px; height: 112px; object-fit: cover; border-radius: 999px; margin-bottom: 10px; }
+.people h3 { margin: 0; font-size: 18px; line-height: 1.3; }
+.people span { font-size: 13px; font-weight: 600; color: #0E5F8A; }
+@media (max-width: 767px) { .people { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .people li { padding: 18px 10px; } .people img { width: 88px; height: 88px; } .people-inner > .btn { align-self: stretch; text-align: center; } }
+
+/* contact: two team cards per row, shorter text */
+#team .team-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+#team .member { display: grid; grid-template-columns: 96px minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; column-gap: 18px; row-gap: 4px; align-content: start; align-items: start; padding: 24px; }
+#team .member > img { grid-column: 1; grid-row: 1 / span 2; width: 96px; height: 96px; margin: 0; }
+#team .member-text { display: contents; }
+#team .member h3 { grid-column: 2; grid-row: 1; align-self: end; margin: 0; font-size: 21px; }
+#team .member-role { grid-column: 2; grid-row: 2; align-self: start; }
+#team .member p { grid-column: 1 / -1; grid-row: 3; margin: 14px 0 0; font-size: 15.5px; line-height: 1.65; color: #475569; }
+#team .member-contact { grid-column: 1 / -1; grid-row: 4; flex-direction: column; gap: 0; }
+@media (max-width: 900px) { #team .team-list { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 420px) { #team .member { grid-template-columns: 76px minmax(0, 1fr); column-gap: 14px; padding: 20px 18px; } #team .member > img { width: 76px; height: 76px; } #team .member h3 { font-size: 19px; } }
+
+/* Calm layout: smaller type, more space. Applies to pages with <body class="calm"> */
+body.calm .wrap { max-width: 1080px; }
+body.calm .hero-inner { padding-top: 76px; padding-bottom: 76px; gap: 40px; }
+body.calm .hero-intro { gap: 20px; max-width: 800px; }
+body.calm .hero-h1 { font-size: clamp(32px, 3.5vw, 46px); line-height: 1.18; font-weight: 700; text-wrap: balance; }
+body.calm .hero-p { font-size: 17px; line-height: 1.65; max-width: 660px; }
+body.calm .hero-cards { gap: 24px; }
+body.calm .hero-card { flex-basis: 380px; padding: 28px 30px; gap: 14px; border-radius: 16px; }
+body.calm .hero-card-h2 { font-size: 20px; line-height: 1.35; font-weight: 600; }
+body.calm .hero-card-p { font-size: 16px; line-height: 1.6; }
+body.calm .hero-card-btn { margin-top: auto; }
+body.calm .h2 { font-size: clamp(27px, 2.7vw, 34px); line-height: 1.22; font-weight: 700; text-wrap: balance; }
+body.calm .cost-inner, body.calm .data-inner { padding-top: 80px; padding-bottom: 80px; gap: 56px; }
+body.calm .cost-left, body.calm .data-left { flex-basis: 400px; gap: 20px; }
+body.calm .body-lg { font-size: 17px; line-height: 1.65; }
+body.calm .cost-panel, body.calm .data-card { flex-basis: 340px; padding: 32px; gap: 20px; border-radius: 16px; box-shadow: none; }
+body.calm .data-card { border: 1px solid #E1E8F0; }
+body.calm .stat-num { font-size: clamp(38px, 3.6vw, 46px); font-weight: 700; }
+body.calm .dlist { gap: 12px; padding-top: 20px; }
+body.calm .fitlist { gap: 12px; }
+body.calm .data-card-h3 { font-size: 19px; font-weight: 600; }
+body.calm .smallprint { line-height: 1.6; }
+body.calm .chiprow { padding: 16px 18px; gap: 12px; box-shadow: none; border: 1px solid #E1E8F0; }
+body.calm .people-inner { padding-top: 80px; padding-bottom: 80px; gap: 32px; }
+body.calm .people { gap: 18px; }
+body.calm .people li { padding: 26px 16px; border-top-width: 1px; }
+body.calm .people h3 { font-size: 17px; font-weight: 600; }
+body.calm .footer-inner { padding-top: 56px; padding-bottom: 32px; }
+@media (max-width: 767px) {
+  body.calm .hero-inner { padding: 48px 20px; gap: 30px; }
+  body.calm .hero-intro { gap: 16px; }
+  body.calm .hero-h1 { font-size: 30px; line-height: 1.25; }
+  body.calm .hero-p, body.calm .body-lg { font-size: 16px; }
+  body.calm .hero-cards { gap: 14px; }
+  body.calm .hero-card { flex-basis: auto; padding: 22px 20px; }
+  body.calm .h2 { font-size: 25px; }
+  body.calm .cost-inner, body.calm .data-inner, body.calm .people-inner { padding: 52px 20px; gap: 30px; }
+  body.calm .cost-left, body.calm .data-left { flex-basis: auto; gap: 16px; }
+  body.calm .cost-panel, body.calm .data-card { flex-basis: auto; padding: 22px 20px; }
+  body.calm .people { gap: 14px; }
+  body.calm .people li { padding: 22px 10px; }
+}
+
+/* Calm layout, other pages: same sizing and spacing as Home */
+body.calm .hero-inner--tight { gap: 18px; }
+body.calm .hero-p--cap, body.calm .hero-p--wide { max-width: 660px; }
+body.calm .hero-note { margin: 0; }
+body.calm .hero-inner--data { padding-top: 76px; padding-bottom: 76px; gap: 56px; }
+body.calm .hero-left--data { flex-basis: 460px; gap: 22px; }
+body.calm .hero-h1--data { font-size: clamp(32px, 3.5vw, 46px); line-height: 1.18; font-weight: 700; text-wrap: balance; }
+body.calm .hero-p--data { font-size: 17px; line-height: 1.65; }
+body.calm .hero-card-data { flex-basis: 360px; padding: 30px; gap: 18px; border-radius: 16px; }
+body.calm .hero-inner--legal { padding-top: 64px; padding-bottom: 64px; }
+body.calm .hero-h1--legal { font-size: clamp(30px, 3.2vw, 42px); font-weight: 700; }
+body.calm .sec-inner-80, body.calm .video-inner, body.calm .stack-inner, body.calm .how-inner, body.calm .what-inner, body.calm .role-inner, body.calm .team-inner { padding-top: 80px; padding-bottom: 80px; }
+body.calm .cross-inner, body.calm .also-inner { padding-top: 48px; padding-bottom: 48px; }
+body.calm .how-inner { gap: 56px; }
+body.calm .how-left, body.calm .honest-left { gap: 18px; }
+body.calm .video-head { max-width: 720px; }
+body.calm .video-head p.body-md, body.calm .blind-left p, body.calm .head-block--800 p, body.calm .head-block--760 p, body.calm .head-block--820 p, body.calm .role-card p { font-size: 17px; line-height: 1.65; }
+body.calm .head-block--800 p.eyebrow, body.calm .head-block--760 p.eyebrow, body.calm .head-block--820 p.eyebrow, body.calm .video-head p.eyebrow, body.calm .blind-left p.eyebrow { font-size: 13px; }
+body.calm .stat-panel { box-shadow: none; }
+body.calm .fcard, body.calm .wcard, body.calm .stepcard, body.calm .ctile { border-radius: 16px; }
+body.calm .fcard h3, body.calm .wcard h3, body.calm .stepcard h3 { font-weight: 600; line-height: 1.35; }
+body.calm .fcard p, body.calm .wcard p, body.calm .stepcard p, body.calm .ctile p { line-height: 1.6; }
+body.calm #employers .grid .tile, body.calm #employees .grid .tile, body.calm #what .tile, body.calm #role .tile, body.calm #curious .tile, body.calm #license .tile, body.calm #steps .tile, body.calm #team .tile { border-top-width: 2px; box-shadow: 0 4px 14px rgba(27,47,82,.05); }
+body.calm .faq summary { font-size: 16.5px; font-weight: 600; line-height: 1.45; }
+body.calm .faq details { box-shadow: 0 4px 14px rgba(27,47,82,.05); }
+body.calm .legal-wrap h2 { font-weight: 700; }
+@media (max-width: 767px) {
+  body.calm .hero-inner--data, body.calm .hero-inner--legal { padding: 48px 20px; gap: 28px; }
+  body.calm .hero-left--data, body.calm .hero-card-data { flex-basis: auto; }
+  body.calm .hero-left--data { gap: 16px; }
+  body.calm .hero-card-data { padding: 22px 20px; }
+  body.calm .hero-h1--data, body.calm .hero-h1--legal { font-size: 30px; line-height: 1.22; }
+  body.calm .hero-p--data, body.calm .video-head p.body-md, body.calm .blind-left p, body.calm .head-block--800 p, body.calm .head-block--760 p, body.calm .role-card p { font-size: 16px; }
+  body.calm .head-block--800 p.eyebrow, body.calm .head-block--760 p.eyebrow, body.calm .video-head p.eyebrow, body.calm .blind-left p.eyebrow { font-size: 13px; }
+  body.calm .sec-inner-80, body.calm .video-inner, body.calm .stack-inner, body.calm .how-inner, body.calm .what-inner, body.calm .role-inner, body.calm .team-inner { padding: 52px 20px; }
+  body.calm .how-inner { gap: 30px; }
+  body.calm .how-left, body.calm .honest-left { flex-basis: auto; }
 }

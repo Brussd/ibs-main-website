@@ -1693,10 +1693,6 @@ img[width="150"] { max-width: none; }
   .nav-link.is-current:hover { text-decoration: underline; text-underline-offset: 4px; }
   .site-header a[href^="tel:"]:hover,
   .site-header a[href^="mailto:"]:hover { text-decoration: none; }
-  .site-footer .logo-link:hover {
-    opacity: .82;
-    text-decoration: none;
-  }
   .site-footer a:hover { color: #FFFFFF; text-decoration: underline; text-underline-offset: 3px; }
   a[href^="tel:"]:hover,
   a[href^="mailto:"]:hover { text-decoration: underline; text-underline-offset: 3px; }

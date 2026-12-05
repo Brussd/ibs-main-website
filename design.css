@@ -389,3 +389,7 @@ body.legal2 .legal-date strong, body.legal2 .legal-date * { color: #1B2F52 !impo
   .site-header .logo-link:hover, .site-footer .logo-link:hover { opacity: 1; text-decoration: none; }
   .site-header .logo-link:hover > *, .site-footer .logo-link:hover > * { opacity: .82; }
 }
+/* both logos: no grey tap shadow, same light fade when pressed on touch screens, same white behind */
+.site-header .logo-link, .site-footer .logo-link { -webkit-tap-highlight-color: transparent; }
+.site-header .logo-link:active > *, .site-footer .logo-link:active > * { opacity: .82; }
+.site-footer .footer-logo-box { background: #FFFFFF; box-shadow: none; }

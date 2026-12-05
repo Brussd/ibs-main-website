@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us | Integrated Benefit Systems</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo-link" href="index.html" aria-label="Integrated Benefit Systems home">
+      <img class="logo" src="assets/logo.png" width="883" height="883" alt="Integrated Benefit Systems">
+    </a>
+    <button class="nav-toggle" type="button" id="nav-toggle"
+            aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle-text">Menu</span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="benefits.html">Benefits</a>
+      <a class="nav-link nav-link--badge" href="data-licensing.html">Data Licensing <span class="badge">NEW</span></a>
+      <a class="nav-link is-current" href="#top" aria-current="page">About Us</a>
+      <a class="nav-link" href="contact.html">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section id="top" class="hero hero--about">
+    <div class="wrap hero-inner hero-inner--tight">
+      <p class="eyebrow eyebrow--green">ABOUT INTEGRATED BENEFIT SYSTEMS</p>
+      <h1 class="hero-h1 hero-h1--wide">Stronger benefits. Lower cost. A team that explains it plainly.</h1>
+      <p class="hero-p hero-p--wide">We are a strategic resource for employers who want to strengthen employee benefits while improving financial efficiency.</p>
+      <div class="hero-btns--lg">
+        <a class="btn btn--green" href="#contact">Book a discovery call</a>
+        <a class="btn btn--outline" href="contact.html#team">Meet the team</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap what-inner">
+      <div class="head-block--760">
+        <p class="eyebrow eyebrow--blue">WHAT WE DO</p>
+        <h2 class="h2">We work alongside business owners.</h2>
+        <p>Not a one-size-fits-all package. We look at your situation first.</p>
+      </div>
+
+      <div class="three">
+        <div class="tile wcard">
+          <span class="num-badge" aria-hidden="true">1</span>
+          <h3>Identify opportunities</h3>
+          <p>Where your benefit spending, tax position and team needs leave room to do better.</p>
+        </div>
+        <div class="tile wcard">
+          <span class="num-badge" aria-hidden="true">2</span>
+          <h3>Evaluate solutions</h3>
+          <p>Compare thoughtful, tax-advantaged options that fit your business, not a generic plan.</p>
+        </div>
+        <div class="tile wcard">
+          <span class="num-badge" aria-hidden="true">3</span>
+          <h3>Connect you with specialists</h3>
+          <p>We introduce you to experienced professionals who implement and administer the program.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="role" class="sec-role">
+    <div class="wrap role-inner">
+      <div class="role-left">
+        <p class="eyebrow eyebrow--blue">OUR ROLE, IN PLAIN WORDS</p>
+        <h2 class="h2">We help you understand your options, then connect you with the right experts.</h2>
+      </div>
+
+      <div class="tile role-card">
+        <p>The qualified professionals we introduce you to administer flexible, employer-managed, tax-advantaged benefit strategies. These can offer real advantages for both the business and its employees.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="also">
+    <div class="wrap also-inner">
+      <div class="also-left">
+        <p class="eyebrow eyebrow--blue">ALSO FROM INTEGRATED BENEFIT SYSTEMS</p>
+        <p>We also introduce qualifying companies to DataSupply.ai, an independent intermediary for licensing business records to AI companies.</p>
+      </div>
+      <a class="btn btn--navy" href="data-licensing.html">See data licensing</a>
+    </div>
+  </section>
+
+  <section id="contact" class="sec-contact">
+    <div class="wrap contact-inner">
+      <div class="contact-left contact-left--lg">
+        <p class="eyebrow eyebrow--green eyebrow--card">LET&rsquo;S TALK</p>
+        <h2 class="h2 h2--white">Book a discovery call.</h2>
+        <p class="contact-p">Employer or employee, tell us a little and our team will reply within 24 hours. There is no obligation.</p>
+      </div>
+
+      <form class="contact-form" action="#">
+        <h3 class="form-title">Tell us about you</h3>
+
+        <div class="field">
+          <label for="f-role">I am an</label>
+          <select id="f-role" name="role">
+            <option value="employer">Employer / business owner</option>
+            <option value="employee">Employee</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="f-name">Full name</label>
+          <input type="text" id="f-name" autocomplete="name" name="name" required>
+        </div>
+
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input type="email" id="f-email" inputmode="email" autocomplete="email" name="email" required>
+        </div>
+
+        <div class="field">
+          <label for="f-phone">Phone</label>
+          <input type="tel" id="f-phone" inputmode="tel" autocomplete="tel" name="phone" required>
+        </div>
+
+        <div class="field emp-only">
+          <label for="f-company">Company name</label>
+          <input type="text" id="f-company" autocomplete="organization" name="company">
+        </div>
+
+        <div class="frow emp-only">
+          <div class="field">
+            <label for="f-size">Number of employees</label>
+            <select id="f-size" name="size">
+              <option>1 to 9</option>
+              <option>10 to 24</option>
+              <option>25 to 49</option>
+              <option>50 to 99</option>
+              <option>100 to 250</option>
+              <option>More than 250</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-renew">When does your plan renew?</label>
+            <select id="f-renew" name="renew">
+              <option>Within 3 months</option>
+              <option>3 to 6 months</option>
+              <option>6 to 12 months</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field ee-only">
+          <label for="f-work">Where do you work? (optional)</label>
+          <input type="text" id="f-work" autocomplete="organization" name="work">
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" id="f-consent" name="consent" required>
+          <span>I agree that Integrated Benefit Systems may contact me by email or phone about my inquiry. If I ask about data licensing, my answers may be shared with DataSupply.ai only to check fit. I can opt out at any time. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</span>
+        </label>
+
+        <button type="submit" class="btn btn--blue submit-btn">Send my details</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-top">
+      <div class="fcol fcol--brand">
+        <a class="logo-link footer-logo-box" href="index.html" aria-label="Integrated Benefit Systems home"><img class="footer-logo" src="assets/logo.png" width="883" height="883" alt="Integrated Benefit Systems" loading="lazy" decoding="async"></a>
+        <p class="footer-tag">Stronger Benefits. Lower Cost.</p>
+      </div>
+
+      <div class="fcol fcol--contact">
+        <p class="fhead">CONTACT</p>
+        <p><a href="mailto:julieh@integratedbenefitsystems.com">julieh@integratedbenefitsystems.com</a></p>
+        <p><a href="tel:+18014136687">801-413-6687</a></p>
+      </div>
+
+      <div class="fcol fcol--hours">
+        <p class="fhead">OFFICE HOURS</p>
+        <p class="nowrap">Mon to Fri: 10:00 am to 5:00 pm MT</p>
+      </div>
+
+      <div class="fcol fcol--company">
+        <p class="fhead">COMPANY</p>
+        <p><a href="about.html">About Us</a></p>
+        <p><a href="privacy.html">Privacy Policy</a></p>
+        <p><a href="terms.html">Terms &amp; Conditions</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Julie Integrated Benefit Systems.</p>
+      <p>Data licensing is offered through a referral relationship with DataSupply.ai, an independent company not affiliated with or endorsed by any AI company. No offer or payment is guaranteed.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

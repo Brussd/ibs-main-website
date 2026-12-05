@@ -383,3 +383,9 @@ body.legal2 .legal-date strong, body.legal2 .legal-date * { color: #1B2F52 !impo
   .h-team .faces span { width: 100%; margin: 10px 0 0; text-align: center; }
   body.p2 main .h-team .mini { text-align: center; }
 }
+/* logo hover: header and footer fade the logo itself the same way; the footer box stays solid */
+.site-header .logo-link > *, .site-footer .logo-link > * { transition: opacity .2s ease; }
+@media (hover: hover) and (pointer: fine) {
+  .site-header .logo-link:hover, .site-footer .logo-link:hover { opacity: 1; text-decoration: none; }
+  .site-header .logo-link:hover > *, .site-footer .logo-link:hover > * { opacity: .82; }
+}

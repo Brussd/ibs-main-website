@@ -119,6 +119,8 @@ body.p2 section[id] { scroll-margin-top: 100px; }
 .video-box { max-width: 860px; margin: 40px auto 0; padding: 14px; background: #1B2F52; border-radius: 20px; box-shadow: 0 22px 48px rgba(27,47,82,.18); }
 .video-box .video-embed { margin: 0; max-width: none; width: 100%; border-radius: 12px; overflow: hidden; }
 .video-box video { display: block; width: 100%; height: auto; }
+.video-box--crop .video-embed { aspect-ratio: 1248 / 720; }
+.video-box--crop video { height: 100%; object-fit: cover; }
 .tag--white { background: #FFFFFF; }
 .why--wide { grid-template-columns: minmax(0, .85fr) minmax(0, 1.4fr); }
 .why--wide .why-intro .mBtn { margin-top: 8px; }
